@@ -205,3 +205,6 @@ handlers:
 4. **Deployment:** The app is deployed on Google App Engine using Node.js runtime and is accessible via the provided URL.
 
 This completes the process of developing and deploying an image upload and label detection web app on Google Cloud!
+
+# State:
+Working
